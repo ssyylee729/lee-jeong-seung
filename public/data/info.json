@@ -119,7 +119,8 @@
       "summary": "2027.1/23~24 KBS 부산홀 2회. 선예매 1차 11/17(화) 20:00, 2차(글로벌) 11/18(수) 20:00, 일반예매 11/19(목) 20:00. 회차당 1인 2매",
       "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13260",
       "openAt": "2026-11-19T20:00+09:00",
-      "subtype": "멜론티켓"
+      "subtype": "멜론티켓",
+      "image": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/11/20261110183228b993289f-64d4-48ac-a857-9c8a67574099.jpg"
     },
     {
       "week": "2026-11-09",
@@ -253,6 +254,83 @@
       "url": "https://www.museum.go.kr/MUSEUM/main/index.do",
       "deadline": "2026-11-27",
       "deadlineText": "개막"
+    },
+    {
+      "week": "2026-11-23",
+      "category": "concert",
+      "artist": "태연",
+      "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "summary": "KSPO DOME 2027.1.15~17 3회. 국내 팬클럽 선예매 12/1(화) 20:00, 글로벌 선예매 12/2(수) 20:00, 일반예매 12/3(목) 20:00. 전석 165,000원, 회차당 1인 2매.",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16279937",
+      "unverified": true,
+      "openAt": "2026-12-03T20:00+09:00",
+      "subtype": "멜론티켓",
+      "image": "https://cdn.topstarnews.net/news/photo/202611/16279937_2092433_2618_crop.jpg"
+    },
+    {
+      "week": "2026-11-23",
+      "category": "concert",
+      "artist": "슈퍼주니어-D&E",
+      "title": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15",
+      "summary": "인천 네이버 아레나 앳 인스파이어 2027.1.9(토) 18:00·1.10(일). 블로그 기준 팬클럽 선예매 11/30(월) 20:00, 일반예매 12/2(수) 20:00, NOL. YES24 오픈 목록에도 11/30 20:00으로 나와 있어 예매처 재확인 필요.",
+      "url": "https://www.make2t.kr/2026/11/2027-super-junior-de-concert-ticket-booking.html",
+      "unverified": true,
+      "openAt": "2026-12-02T20:00+09:00",
+      "subtype": "인터파크"
+    },
+    {
+      "week": "2026-11-23",
+      "category": "concert",
+      "artist": "정동하 X 알리",
+      "title": "SONG : THE BATTLE OF LEGENDS - 고양 [비지정석]",
+      "summary": "고양어울림누리 어울림극장 12/31(목) 공연. YES24 비지정석 티켓 12/1(화) 19:00 오픈. 일반 좌석은 10/29 13:00에 티켓링크·NOL에서 먼저 오픈됨.",
+      "url": "https://ticket.yes24.com/",
+      "unverified": true,
+      "openAt": "2026-12-01T19:00+09:00",
+      "subtype": "YES24"
+    },
+    {
+      "week": "2026-11-23",
+      "category": "culture",
+      "subtype": "OTT",
+      "title": "넷플릭스 한국 TV 시리즈 TOP5",
+      "summary": "FlixPatrol 11/26 기준: 1 푸른길, 2 굿파트너, 3 나인 투 식스, 4 데블스 플랜, 5 나는 SOLO. 키노라이츠 11/28 기준으로는 굿파트너 2·100일의 거짓말·푸른길 순서로 집계가 다름.",
+      "url": "https://flixpatrol.com/top10/netflix/south-korea/",
+      "unverified": true,
+      "list": true
+    },
+    {
+      "week": "2026-11-23",
+      "category": "culture",
+      "subtype": "도서",
+      "title": "교보문고 종합 주간 베스트셀러 주요 순위",
+      "summary": "교보문고 종합 11/20~26 집계: 1위 무라카미 하루키 '가호'(5주 연속), 3위 '판다월드에 놀러 오세요!'(신규 진입), 6위 '백앤아×고고프렌즈 국어별동대 2: 위기'(신규 진입).",
+      "url": "https://www.fnnews.com/news/202611261444300823",
+      "unverified": true,
+      "list": true
+    },
+    {
+      "week": "2026-11-23",
+      "category": "culture",
+      "subtype": "전시",
+      "title": "서울 미디어아트 전시플랫폼 겨울 정기전시",
+      "summary": "청계천 오간수교 미디어파사드 등 서울 도심 5개 플랫폼에서 12/1(화) 18시 개막, 총 79점. 12/11~2027.1.10에는 '2026 서울라이트 광화문' 연계 특별전시가 열림.",
+      "url": "https://seoul.thesegye.com/news/view/1065584356325722",
+      "unverified": true,
+      "deadline": "2026-12-01",
+      "deadlineText": "개막",
+      "image": "https://seoul.thesegye.com/news/data/2026/11/29/p1065584356325722_460_thum.png"
+    },
+    {
+      "week": "2026-11-23",
+      "category": "culture",
+      "subtype": "전시",
+      "title": "2026 서울아트쇼",
+      "summary": "코엑스 A홀 12/23~27, 15회째 아트페어. 운영 시간: 12/23 15:00~19:00, 12/24~26 11:00~19:00, 12/27 11:00~17:00. 한국미술 특별전 중심.",
+      "url": "https://www.coex.co.kr/exhibitions/2026%EC%84%9C%EC%9A%B8%EC%95%84%ED%8A%B8%EC%87%BC/",
+      "deadline": "2026-12-23",
+      "deadlineText": "개막",
+      "image": "https://www.coex.co.kr/wp-content/uploads/2026/01/%EC%84%9C%EC%9A%B8%EC%95%84%ED%8A%B8%EC%87%BC_%EC%A0%95%EC%82%AC%EA%B0%81%ED%98%95-SEOUL-ART-SHOW.jpg"
     }
   ],
   "briefings": {
@@ -266,6 +344,18 @@
         "'헝거게임 50번째 추첨의 날' 11/18(수) 국내 세계 최초 개봉, 같은 날 '폭설'도 개봉",
         "넷플릭스 '꿀알바' 11/2~8 글로벌 비영어 1위·22개국 1위, 티빙 '대리수능' 11/23(월) 18:00 공개",
         "교보 종합 '가호' 3주 연속 1위, 모란디 원작 82점 전시 11/21(토) 더현대 서울 개막"
+      ]
+    },
+    "2026-11-23": {
+      "concert": [
+        "예매 임박 순 1번째: 슈퍼주니어-D&E 팬클럽 선예매 11/30(월) 20:00, 일반 12/2(수) 20:00 NOL(블로그 기준)",
+        "정동하X알리 12/31 고양 공연, YES24 비지정석 12/1(화) 19:00 오픈",
+        "태연 약 1년 10개월 만의 KSPO DOME 단독 공연, 선예매 12/1(화) 20:00, 일반예매 12/3(목) 20:00"
+      ],
+      "culture": [
+        "무라카미 하루키 '가호', 교보문고 종합 주간 1위 5주 연속(11/20~26 집계)",
+        "넷플릭스 한국 TV 순위 FlixPatrol 11/26 기준 '푸른길' 1위, '굿파트너'·'나인 투 식스'가 뒤따라",
+        "서울 도심 5곳 미디어아트 겨울전 12/1(화) 18:00 개막, 서울라이트 광화문 연계전은 12/11부터"
       ]
     }
   }
