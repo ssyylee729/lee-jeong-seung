@@ -258,29 +258,6 @@
     {
       "week": "2026-11-23",
       "category": "concert",
-      "artist": "태연",
-      "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
-      "summary": "KSPO DOME 2027.1.15~17 3회. 국내 팬클럽 선예매 12/1(화) 20:00, 글로벌 선예매 12/2(수) 20:00, 일반예매 12/3(목) 20:00. 전석 165,000원, 회차당 1인 2매.",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16279937",
-      "unverified": true,
-      "openAt": "2026-12-03T20:00+09:00",
-      "subtype": "멜론티켓",
-      "image": "https://cdn.topstarnews.net/news/photo/202611/16279937_2092433_2618_crop.jpg"
-    },
-    {
-      "week": "2026-11-23",
-      "category": "concert",
-      "artist": "슈퍼주니어-D&E",
-      "title": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15",
-      "summary": "인천 네이버 아레나 앳 인스파이어 2027.1.9(토) 18:00·1.10(일). 블로그 기준 팬클럽 선예매 11/30(월) 20:00, 일반예매 12/2(수) 20:00, NOL. YES24 오픈 목록에도 11/30 20:00으로 나와 있어 예매처 재확인 필요.",
-      "url": "https://www.make2t.kr/2026/11/2027-super-junior-de-concert-ticket-booking.html",
-      "unverified": true,
-      "openAt": "2026-12-02T20:00+09:00",
-      "subtype": "인터파크"
-    },
-    {
-      "week": "2026-11-23",
-      "category": "concert",
       "artist": "정동하 X 알리",
       "title": "SONG : THE BATTLE OF LEGENDS - 고양 [비지정석]",
       "summary": "고양어울림누리 어울림극장 12/31(목) 공연. YES24 비지정석 티켓 12/1(화) 19:00 오픈. 일반 좌석은 10/29 13:00에 티켓링크·NOL에서 먼저 오픈됨.",
@@ -331,6 +308,154 @@
       "deadline": "2026-12-23",
       "deadlineText": "개막",
       "image": "https://www.coex.co.kr/wp-content/uploads/2026/01/%EC%84%9C%EC%9A%B8%EC%95%84%ED%8A%B8%EC%87%BC_%EC%A0%95%EC%82%AC%EA%B0%81%ED%98%95-SEOUL-ART-SHOW.jpg"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "최유리",
+      "title": "최유리 콘서트 2026 : 머무름 ENCORE",
+      "summary": "12/12(토)~13(일) 올림픽공원 티켓링크 라이브 아레나. 11/30(월) 20:00 티켓링크에서 이미 오픈했고, 남은 좌석이 있는지는 확인하지 못함",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289299",
+      "unverified": true,
+      "openAt": "2026-11-30T20:00+09:00",
+      "subtype": "티켓링크",
+      "image": "https://cdn.topstarnews.net/news/photo/202611/16289299_2103352_2555_crop.jpg"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "슈퍼주니어-D&E",
+      "title": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: The 15/15",
+      "summary": "2027.1/9(토) 18시·1/10(일) 16시 인천 네이버 아레나 앳 인스파이어. 팬클럽 선예매 11/30(월) 20:00(종료), 일반예매 12/2(수) 20:00. VIP 198,000원·일반 168,000원, 회차당 2매. 일정 변경 없음",
+      "url": "https://nol.yanolja.com/ticket/products/26016656",
+      "openAt": "2026-12-02T20:00+09:00",
+      "subtype": "인터파크",
+      "image": "https://ticketimage.interpark.com/Play/image/large/26/26016656_p.gif"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "indigo la End",
+      "title": "indigo la End ONEMAN LIVE in KOREA 「Blue Laundry」",
+      "summary": "일본 밴드 인디고 라 엔드의 단독 내한 공연. 2027.2/13 예스24 원더로크홀, 90분. YES24 단독 판매이며 12/2(수) 20:00 티켓 오픈",
+      "url": "https://ticket.yes24.com/Perf/60869",
+      "openAt": "2026-12-02T20:00+09:00",
+      "subtype": "YES24"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "라포엠",
+      "title": "2027 라포엠 단독콘서트 〈LA POEM SYMPHONY〉",
+      "summary": "2027.1/2~3 세종문화회관 대극장, 약 60인조 오케스트라 협연. 팬클럽 선예매 11/30(월) 19:00~12/2(수) 23:59, 일반예매 12/3(목) 17:00 NOL·세종문화회관 홈페이지",
+      "url": "https://news.jkn.co.kr/post/1121047",
+      "unverified": true,
+      "openAt": "2026-12-03T17:00+09:00",
+      "subtype": "인터파크",
+      "image": "https://images.jkn.co.kr/data/images/full/112/89/1128975.jpg?v=1795572977&width=1200&height=630"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "태연",
+      "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
+      "summary": "2027.1/15(금) 19시, 1/16·17 17시 KSPO DOME, 전석 165,000원. 국내 팬클럽 선예매 12/1(화) 20:00, 글로벌 선예매 12/2(수) 20:00, 일반예매 12/3(목) 20:00 멜론티켓. 일정 변경 없음",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=293601",
+      "unverified": true,
+      "openAt": "2026-12-03T20:00+09:00",
+      "subtype": "멜론티켓",
+      "image": "https://cdn.goodkyung.com/news/thumbnail/202611/293601_268235_3646_v150.jpg"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "마마무",
+      "title": "MAMAMOO 2026 WORLD TOUR [4WARD] FINALE in SEOUL",
+      "summary": "2027.1/2(토) 17시·1/3(일) 16시 티켓링크 라이브 아레나. 팬클럽 선예매 11/30(월) 20:00~12/3(목) 23:59, 일반예매 12/4(금) 20:00, 휠체어석 12/7(월) 10:00",
+      "url": "https://www.ticketlink.co.kr/help/notice/66663",
+      "openAt": "2026-12-04T20:00+09:00",
+      "subtype": "티켓링크",
+      "image": "https://image.toast.com/aaaaab/ticketlink/TKL_6/MMM_open_1127.jpg"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "PLAVE",
+      "title": "2026 PLAVE World Tour [KEEP IT MANIC] Encore",
+      "summary": "2027.1/22(금) 19시, 1/23 18시, 1/24 17시 고척스카이돔 3회. 팬클럽 선예매 12/1(화) 20:00, 일반예매 12/4(금) 20:00 NOL 단독",
+      "url": "https://www.munhwa.com/article/11632618",
+      "unverified": true,
+      "openAt": "2026-12-04T20:00+09:00",
+      "subtype": "인터파크",
+      "image": "https://wimg.munhwa.com/news/cms/2026/11/19/news-p.v1.20261119.ed8496108d0c4570b15c0bb5362da85e_R.jpg"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "concert",
+      "artist": "iKON",
+      "title": "iKON FAN CONCERT in SEOUL -FOUREVER HOMECOMING-",
+      "summary": "약 3년 만의 팬콘서트. 2027.1/9(토) 17시·1/10(일) 16시 세종대 대양홀, 김진환·바비·송윤형·정찬우 4인 출연. 선예매 12/2(수) 20:00, 일반예매 12/7(월) 20:00 NOL",
+      "url": "https://www.viva100.com/article/20261125500288",
+      "unverified": true,
+      "openAt": "2026-12-07T20:00+09:00",
+      "subtype": "인터파크",
+      "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/11/25/.cache/512/20261125500300.jpg?v=20261202092844"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "culture",
+      "subtype": "영화",
+      "title": "폭설",
+      "summary": "11/18 개봉한 홍의정 감독의 미스터리 드라마. KOBIS 집계 12/1 일별 박스오피스 1위(하루 28,528명, 누적 867,620명)로, 11/30까지 13일 연속 1위였다. 2위는 '슬픈 열대'",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289994",
+      "unverified": true,
+      "image": "https://cdn.topstarnews.net/news/photo/202612/16289994_2104561_2437_crop.jpg"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "culture",
+      "subtype": "영화",
+      "title": "어벤져스: 둠스데이 · 듄: 파트 3",
+      "summary": "연말 할리우드 대작 두 편이 같은 날 국내 개봉할 예정. 최근 기사(11/26 자료 기준)는 12/16 개봉으로 보도했지만, 이전 자료에는 12/18(북미 기준)로 나와 있어 확인이 필요하다",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=323090",
+      "unverified": true,
+      "deadline": "2026-12-16",
+      "deadlineText": "개봉",
+      "list": true
+    },
+    {
+      "week": "2026-11-30",
+      "category": "culture",
+      "subtype": "OTT",
+      "title": "천천히 강렬하게 (넷플릭스)",
+      "summary": "넷플릭스 12월 한국 시리즈, 총 22부작. 12/11(금) 17:00 1~8화, 12/18 9~15화, 12/25 16~22화로 나눠 공개할 예정",
+      "url": "https://ott.beforeforget.co.kr/guides/netflix-december-2026/",
+      "unverified": true,
+      "deadline": "2026-12-11",
+      "deadlineText": "공개",
+      "image": "https://ott.beforeforget.co.kr/assets/netflix-dec-typography.webp"
+    },
+    {
+      "week": "2026-11-30",
+      "category": "culture",
+      "subtype": "OTT",
+      "title": "넷플릭스 12월 첫 주 공개작",
+      "summary": "넷플릭스 한국 공개 일정 기준 〈허니 트랩〉 12/1, 〈시크리츠〉 12/3, 〈12월이면 산들바람이 불었다〉 12/4 공개. 넷플릭스 한국 TOP10 순위는 확인하지 못함",
+      "url": "https://ott.beforeforget.co.kr/guides/netflix-december-2026/",
+      "unverified": true,
+      "list": true
+    },
+    {
+      "week": "2026-11-30",
+      "category": "culture",
+      "subtype": "전시",
+      "title": "우피치미술관 특별전",
+      "summary": "티켓링크 홈에 2027.1/22~3/21 일정으로 올라온 전시. 장소와 관람료는 확인하지 못했으니 예매 전 상품 페이지를 꼭 확인할 것",
+      "url": "https://www.ticketlink.co.kr/home",
+      "unverified": true,
+      "deadline": "2027-01-22",
+      "deadlineText": "개막",
+      "image": "https://tketlink.dn.toastoven.net/static/ticketlink_rebranding.png"
     }
   ],
   "briefings": {
@@ -356,6 +481,18 @@
         "무라카미 하루키 '가호', 교보문고 종합 주간 1위 5주 연속(11/20~26 집계)",
         "넷플릭스 한국 TV 순위 FlixPatrol 11/26 기준 '푸른길' 1위, '굿파트너'·'나인 투 식스'가 뒤따라",
         "서울 도심 5곳 미디어아트 겨울전 12/1(화) 18:00 개막, 서울라이트 광화문 연계전은 12/11부터"
+      ]
+    },
+    "2026-11-30": {
+      "concert": [
+        "태연 1년 10개월 만의 단독 콘서트, KSPO DOME 3회 일반예매 12/3(목) 20:00 멜론티켓",
+        "PLAVE 고척돔 앙코르와 마마무 서울 피날레 일반예매가 12/4(금) 20:00 같은 시각에 열림",
+        "슈퍼주니어-D&E 일반예매 12/2(수) 20:00 NOL, 오픈 전부터 콘서트 주간 3위·402명 찜"
+      ],
+      "culture": [
+        "'폭설' KOBIS 12/1 일별 박스오피스 1위, 11/30까지 13일 연속 1위·누적 86만여 명",
+        "'어벤져스: 둠스데이'·'듄: 파트 3' 12/16(수) 국내 동시 개봉 예정, 12/18이라는 자료도 있어 확인 필요",
+        "넷플릭스 22부작 '천천히 강렬하게' 12/11(금) 17:00 1~8화 공개, 3주에 걸쳐 나눠 공개"
       ]
     }
   }
